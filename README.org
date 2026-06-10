@@ -1,0 +1,11 @@
+# YATILIA
+Yet Another Teensy ILI9341 Arduino Library
+
+## Introduction
+I ordered accidentally a 2.4" TFT LCD display with ILI9341 controller with 8 Bit parallel interface to use it with my Teensy 4.1, instead of SPI and sadly there isn't much
+support for it in the Arduino ecosystem, yet, so I decided to try to write my own library for it :)
+
+## Disclaimer
+This library is still in early development and may contain bugs and/or change completely.
+Use at your own risk!
+
